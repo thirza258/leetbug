@@ -46,7 +46,7 @@ def test_origin_and_payload_limits(client):
 
 def test_catalog_filters_and_no_private_oracles(client, member):
     response = client.get("/api/problems").json()
-    assert response["total"] == len(CATALOG) == 344
+    assert response["total"] == len(CATALOG) == 365
     assert len(response["items"]) == 20
     second_page = client.get("/api/problems?page=2").json()
     assert len(second_page["items"]) == 20
@@ -62,12 +62,12 @@ def test_catalog_filters_and_no_private_oracles(client, member):
     assert pages[6]["items"][0]["slug"] == "circuit-breaker-cooldown"
     assert pages[11]["items"][0]["slug"] == "bounded-admission-queue"
     assert pages[13]["items"][10]["slug"] == "autoscaler-ceiling-replicas"
-    assert pages[-1]["items"][-1]["slug"] == "retry-duplicate-events"
+    assert pages[-1]["items"][-1]["slug"] == "sliding-log-gc-leak"
     assert client.get(f"/api/problems?page={page_count + 1}").json()["items"] == []
     assert client.get("/api/meta").json()["problem_count"] == len(CATALOG)
-    for category in ("runtime", "logic", "business", "edge"):
-        assert client.get(f"/api/problems?category={category}").json()["total"] == 69
-    assert client.get("/api/problems?category=system_design").json()["total"] == 48
+    for category, expected_total in (("runtime", 72), ("logic", 71), ("business", 73), ("edge", 72)):
+        assert client.get(f"/api/problems?category={category}").json()["total"] == expected_total
+    assert client.get("/api/problems?category=system_design").json()["total"] == 57
     assert client.get("/api/problems?category=data_science").json()["total"] == 10
     assert client.get("/api/problems?category=data_analytics").json()["total"] == 10
     assert client.get("/api/problems?category=business&language=python&difficulty=medium").json()["total"] == sum(
@@ -94,7 +94,7 @@ def test_catalog_filters_and_no_private_oracles(client, member):
         assert len(expanded["public_tests"]) == sum(not test["hidden"] for test in item["tests"])
 
 
-@pytest.mark.parametrize("original_count", [40, 100, 101, 121, 221, 271, 324])
+@pytest.mark.parametrize("original_count", [40, 100, 101, 121, 221, 271, 324, 344])
 def test_catalog_upgrade_preserves_existing_content_and_progress(db_factory, client, member, original_count):
     submission_id = create_attempt(db_factory, member, status="passed", problem_id=original_count)
     with db_factory() as db:
@@ -126,7 +126,7 @@ def test_system_design_discovery_and_progress(client, member, db_factory):
     assert problem["slug"] == "choosing-the-right-system-design"
     create_attempt(db_factory, member, status="passed", problem_id=problem["id"])
     stats = client.get("/api/analytics/me").json()
-    assert {"category": "system_design", "total": 48, "solved": 1} in stats["categories"]
+    assert {"category": "system_design", "total": 57, "solved": 1} in stats["categories"]
     assert {"category": "data_science", "total": 10, "solved": 0} in stats["categories"]
     assert {"category": "data_analytics", "total": 10, "solved": 0} in stats["categories"]
     assert sum(category["total"] for category in stats["categories"]) == stats["total_problems"]

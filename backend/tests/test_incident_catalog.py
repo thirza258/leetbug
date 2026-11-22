@@ -46,7 +46,8 @@ def is_concept_list(value) -> bool:
 def test_catalog_is_append_only_and_covers_the_initial_scope():
     # Positions determine seeded incident and problem IDs; only append new incidents.
     assert ids == ["inventory-reservation-race", "duplicate-payment-retries", "stale-price-cache",
-                   "connection-pool-exhaustion", "retry-amplification-storm", "scheduler-dst-shift"]
+                   "connection-pool-exhaustion", "retry-amplification-storm", "scheduler-dst-shift",
+                   "payment-retry-storm"]
     assert len(set(ids)) == len(ids)
     assert len({incident["problem"]["title"] for incident in INCIDENTS}) == len(INCIDENTS)
     assert {1, 2, 3} <= {incident["level"] for incident in INCIDENTS}
@@ -270,6 +271,10 @@ PARTIAL_FIXES = {
     "scheduler-dst-shift": _partial("scheduler-dst-shift", "starters",
                                     'offset = timedelta(minutes=subscription["utc_offset_minutes"])',
                                     'offset = timedelta(minutes=subscription["utc_offset_minutes"] + 60)'),
+    # Refusing to retry if payment record exists prevents duplicate charges but breaks retry recovery.
+    "payment-retry-storm": _partial("payment-retry-storm", "starters",
+                                    'if rec and rec.get("status") in ("paid", "declined"):',
+                                    'if rec:'),
 }
 
 

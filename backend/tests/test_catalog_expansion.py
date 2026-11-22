@@ -9,23 +9,26 @@ from app.catalog_extra import ADDITIONAL_CATALOG
 from app.catalog_extra.wave2 import SECOND_WAVE
 from app.catalog_extra.wave3 import THIRD_WAVE
 from app.catalog_extra.wave4 import FOURTH_WAVE
+from app.catalog_extra.wave5 import FIFTH_WAVE
 from app.execution import equal
 
 # Other languages run only in the sandbox: python -m app.verify_catalog.
-PYTHON_ADDITIONS = [item for item in ADDITIONAL_CATALOG + SECOND_WAVE + THIRD_WAVE + FOURTH_WAVE if "python" in item["solutions"]]
+PYTHON_ADDITIONS = [item for item in ADDITIONAL_CATALOG + SECOND_WAVE + THIRD_WAVE + FOURTH_WAVE + FIFTH_WAVE if "python" in item["solutions"]]
 
 
 def test_expansion_is_append_only_and_balanced():
-    assert len(CATALOG) == 344
+    assert len(CATALOG) == 365
     assert len(ADDITIONAL_CATALOG) == 100
     assert len(SECOND_WAVE) == 50
     assert len(THIRD_WAVE) == 53
     assert len(FOURTH_WAVE) == 20
+    assert len(FIFTH_WAVE) == 21
     assert CATALOG[120]["slug"] == "circuit-breaker-cooldown"
     assert CATALOG[121:221] == ADDITIONAL_CATALOG
     assert CATALOG[221:271] == SECOND_WAVE
     assert CATALOG[271:324] == THIRD_WAVE
-    assert CATALOG[324:] == FOURTH_WAVE
+    assert CATALOG[324:344] == FOURTH_WAVE
+    assert CATALOG[344:] == FIFTH_WAVE
     assert Counter(item["category"] for item in ADDITIONAL_CATALOG) == {
         "runtime": 20, "logic": 20, "business": 20, "edge": 20, "system_design": 20,
     }
@@ -47,11 +50,17 @@ def test_expansion_is_append_only_and_balanced():
     assert Counter(language for item in FOURTH_WAVE for language in item["solutions"]) == {
         "python": 20,
     }
+    assert Counter(item["category"] for item in FIFTH_WAVE) == {
+        "system_design": 9, "business": 4, "edge": 3, "runtime": 3, "logic": 2,
+    }
+    assert Counter(language for item in FIFTH_WAVE for language in item["solutions"]) == {
+        "python": 21,
+    }
     assert len({item["slug"] for item in CATALOG}) == len(CATALOG)
     assert len({item["title"] for item in CATALOG}) == len(CATALOG)
 
 
-@pytest.mark.parametrize("item", SECOND_WAVE + THIRD_WAVE + FOURTH_WAVE, ids=lambda item: item["slug"])
+@pytest.mark.parametrize("item", SECOND_WAVE + THIRD_WAVE + FOURTH_WAVE + FIFTH_WAVE, ids=lambda item: item["slug"])
 def test_single_language_wave_shape(item):
     (language,) = item["solutions"]
     assert set(item["starters"]) == {language}

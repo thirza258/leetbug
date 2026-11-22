@@ -68,6 +68,40 @@ ASSESSMENT_PACKS = [
         },
         "assistance_policy": {"ai": "enabled", "hints": "enabled"},
     },
+    {
+        "slug": "incident-response-sre",
+        "title": "Incident Response & SRE",
+        "description": "Production incident mitigation: payment retry duplicate charges, wallet race conditions, "
+                       "cache write invalidation, role authorization confusion, and bulkhead semaphore leak. "
+                       "Diagnose root causes under simulated high-severity outages.",
+        "assessment_type": "specialized",
+        "duration_seconds": 90 * 60,
+        "configuration": {
+            "problems": ["payment-duplicate-charge-retry-storm", "wallet-race", "cache-write-invalidation",
+                         "role-confusion", "bulkhead-semaphore-leak"],
+            "languages": ["python"], "diagnosis_required": True, "explanation_required": True,
+            "max_attempts": 10, "max_sessions": None, "randomize_order": False, "feedback": "immediate",
+            "candidate_report": "full", "require_quality_approved": False,
+        },
+        "assistance_policy": {"ai": "disabled", "hints": "restricted"},
+    },
+    {
+        "slug": "distributed-systems-reliability",
+        "title": "Distributed Systems Reliability",
+        "description": "Five distributed systems failure modes: idempotent payment retries, circuit breaker half-open limits, "
+                       "distributed lock fencing token validation, dead letter queue exhaustion, and cache stampede protection. "
+                       "Implement bounded, resilient fixes.",
+        "assessment_type": "specialized",
+        "duration_seconds": 90 * 60,
+        "configuration": {
+            "problems": ["payment-duplicate-charge-retry-storm", "circuit-breaker-half-open-limit",
+                         "distributed-lock-fencing", "dead-letter-exhaustion", "cache-stampede-xfetch"],
+            "languages": ["python"], "diagnosis_required": True, "explanation_required": True,
+            "max_attempts": 10, "max_sessions": None, "randomize_order": False, "feedback": "immediate",
+            "candidate_report": "full", "require_quality_approved": False,
+        },
+        "assistance_policy": {"ai": "disabled", "hints": "restricted"},
+    },
 ]
 
 DEFAULT_RUBRIC = {"weights": dict(ASSESSMENT_WEIGHTS)}

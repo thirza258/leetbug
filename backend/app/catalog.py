@@ -8,6 +8,7 @@ from app.catalog_extra import ADDITIONAL_CATALOG
 from app.catalog_extra.wave2 import SECOND_WAVE
 from app.catalog_extra.wave3 import THIRD_WAVE
 from app.catalog_extra.wave4 import FOURTH_WAVE
+from app.catalog_extra.wave5 import FIFTH_WAVE
 
 
 def code(source: str) -> str:
@@ -5764,3 +5765,5 @@ CATALOG.extend(SECOND_WAVE)
 CATALOG.extend(THIRD_WAVE)
 # IDs 325–344 append data science and data analytics after them.
 CATALOG.extend(FOURTH_WAVE)
+# IDs 345–365 append incident assessment, reliability, and distributed systems after them.
+CATALOG.extend(FIFTH_WAVE)

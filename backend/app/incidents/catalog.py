@@ -11,6 +11,7 @@ from app.incidents.catalog_payments import INCIDENT as DUPLICATE_PAYMENTS
 from app.incidents.catalog_pricing import INCIDENT as STALE_PRICE_CACHE
 from app.incidents.catalog_retries import INCIDENT as RETRY_AMPLIFICATION
 from app.incidents.catalog_scheduler import INCIDENT as SCHEDULER_DST
+from app.incidents.catalog_payment_storm import INCIDENT as PAYMENT_STORM
 
 INCIDENTS: list[dict] = [
     INVENTORY_RACE,
@@ -19,4 +20,5 @@ INCIDENTS: list[dict] = [
     CONNECTION_POOL,
     RETRY_AMPLIFICATION,
     SCHEDULER_DST,
+    PAYMENT_STORM,
 ]

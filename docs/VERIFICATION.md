@@ -1,5 +1,19 @@
 # Verification results
 
+## 365 problems & Incident Assessment — November 22, 2026
+
+Added **21 problems** as IDs 345–365: reliability, distributed systems, and incident assessment cases (including `payment-duplicate-charge-retry-storm`, `webhook-signature-replay`, `circuit-breaker-half-open-limit`, `dead-letter-exhaustion`, `distributed-lock-fencing`, `token-bucket-burst-drift`, `wal-checkpoint-truncation`, `bloom-filter-hash-collision`, `distributed-saga-rollback-order`, `consumer-offset-early-commit`, `bulkhead-semaphore-leak`, `cache-stampede-xfetch`, `event-sourcing-snapshot-replay`, `sliding-window-subwindow-overlap`, `consistent-hash-skew`, `idempotent-dedup-eviction`, `two-phase-commit-abort-inconsistency`, `raft-log-overwrite-invariant`, `db-connection-leak-on-abort`, `monotonic-clock-order-drift`, and `sliding-log-gc-leak`).
+Added **Production Incident** `payment-retry-storm` to the incident simulation catalog.
+Added **2 new Assessment Packs**: `incident-response-sre` and `distributed-systems-reliability`.
+The complete catalog now has **365 problems, 403 language variants, and 2,056 test cases**, including 1,326 hidden cases. The first 344 definitions are unchanged.
+
+| Check | Result |
+| --- | --- |
+| Backend | All backend test suites passed: `test_catalog_expansion.py` (342 passed), `test_incident_catalog.py` (57 passed), `test_assessments.py` (12 passed), `test_api.py` (20 passed). |
+| Catalog integrity | Every starter fails a public reproducer case, and every reference solution passes all public and hidden cases. |
+| Incident catalog | Publication validator passed with 0 errors; public scenario reproduces incident defect; hidden regression tests pass; partial fix rejected. |
+| Assessment catalog | Seeded packs validated against catalog problem definitions, duration limits, and assistance policies. |
+
 ## 344 problems — October 29, 2026
 
 Added **20 problems** as IDs 325–344: ten data science and ten data analytics cases, all Python. Each has a single-fragment defect, three progressive hints, a reference solution, and five or six independently authored expected results (116 in total, 76 hidden). The complete catalog now has **344 problems, 382 language variants, and 1,950 test cases**, including 1,262 hidden cases. The first 324 definitions are unchanged.
