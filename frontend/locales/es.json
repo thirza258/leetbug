@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "problem_library": "Biblioteca de problemas",
+    "courses": "Cursos",
+    "incidents": "Incidentes",
+    "assessments": "Evaluaciones",
+    "my_progress": "Mi progreso",
+    "submissions": "Envíos",
+    "leaderboard": "Tabla de clasificación",
+    "discussions": "Discusiones",
+    "organizations": "Organizaciones",
+    "submit_problem": "Enviar problema"
+  },
+  "labels": {
+    "work_space": "ESPACIO DE TRABAJO",
+    "admin_section": "ADMINISTRACIÓN",
+    "help_guide": "Ayuda y guía",
+    "privacy_policy": "Política de privacidad",
+    "terms_of_service": "Condiciones de servicio",
+    "project_under": "Este proyecto es de nevatal para fines educativos.",
+    "leetbug_version": "LeetBug v1.0"
+  },
+  "auth": {
+    "sign_in": "Iniciar sesión",
+    "sign_up": "Regístrate",
+    "create_account": "Crear cuenta",
+    "welcome_back": "Bienvenido de nuevo.",
+    "start_debugging_practice": "¡Comienza a practicar debugging!",
+    "save_your_fixes": "Guarda tus fix, haz seguimiento de tu progreso y aprende con la comunidad.",
+    "already_part_of_club": "¿Ya formas parte del club?",
+    "new_to_leetbug": "¿Nuevo en LeetBug?",
+    "sign_in_to_continue": "Inicia sesión para continuar",
+    "sign_in_to_submit": "Inicia sesión para enviar un problema"
+  },
+  "buttons": {
+    "continue_debugging": "Continuar depurando",
+    "start_a_case": "Iniciar caso",
+    "cancel": "Cancelar",
+    "post_discussion": "Publicar discusión",
+    "post": "Publicar",
+    "submit": "Enviar",
+    "reset_code": "Restablecer código",
+    "get_hint": "Obtener pista",
+    "next_hint": "Siguiente pista",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "vote": "Votar",
+    "upvote": "Votar a favor",
+    "upvotes": "Votos",
+    "replies": "Respuestas",
+    "reply": "Responder",
+    "close": "Cerrar",
+    "open": "Abrir",
+    "edit": "Editar",
+    "save_changes": "Guardar cambios",
+    "cancel_changes": "Cancelar cambios"
+  },
+  "form": {
+    "title": "Título",
+    "description": "Descripción",
+    "summary": "Resumen",
+    "category": "Categoría",
+    "difficulty": "Dificultad",
+    "language": "Idioma",
+    "buggy_code": "Código defectuoso",
+    "fixed_code": "Código corregido",
+    "hint": "Pista",
+    "problem": "Problema",
+    "body": "Cuerpo",
+    "title_placeholder": "Ingrese el título",
+    "description_placeholder": "Ingrese la descripción",
+    "body_placeholder": "Comparta el contexto, lo que ha probado y dónde se quedó atascado..."
+  },
+  "status": {
+    "queued": "En cola",
+    "running": "Ejecutándose",
+    "passed": "Aprobado",
+    "failed": "Falló",
+    "runtime_error": "Error de tiempo de ejecución",
+    "time_limit": "Límite de tiempo",
+    "memory_limit": "Límite de memoria",
+    "output_limit": "Límite de salida",
+    "service_error": "Error de servicio"
+  },
+  "empty_states": {
+    "no_discussions": "Aún no hay discusiones. Sé el primero en compartir lo que estás pensando.",
+    "no_runs": "Tus ejecuciones y envíos aparecerán aquí.",
+    "no_problems": "365 estudios de caso"
+  },
+  "toasts": {
+    "problem_submitted": "¡Problema enviado! Un administrador lo revisará pronto.",
+    "discussion_posted": "¡Discusión publicada!"
+  },
+  "modes": {
+    "manual": "Manual",
+    "ai": "Asistencia IA"
+  },
+  "filters": {
+    "all": "Todos",
+    "category": "Categoría",
+    "language": "Idioma",
+    "difficulty": "Dificultad",
+    "status": "Estado",
+    "sort": "Ordenar"
+  }
+}

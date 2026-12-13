@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "problem_library": "Pusat Masalah",
+    "courses": "Kursus",
+    "incidents": "Insiden",
+    "assessments": "Assessment",
+    "my_progress": "Progress Saya",
+    "submissions": "Pengiriman",
+    "leaderboard": "Lading",
+    "discussions": "Diskusi",
+    "organizations": "Organisasi",
+    "submit_problem": " Kirim Masalah"
+  },
+  "labels": {
+    "work_space": "LAKON KERJA",
+    "admin_section": "ADMINISTRASI",
+    "help_guide": "Bantuan & Panduan",
+    "privacy_policy": "Kebijian Privasi",
+    "terms_of_service": "Syarat Layanan",
+    "project_under": "Proyek ini milik nevatal untuk tujuan pendidikan.",
+    "leetbug_version": "LeetBug v1.0"
+  },
+  "auth": {
+    "sign_in": "Masuk",
+    "sign_up": "Daftar",
+    "create_account": "Buat Akun",
+    "welcome_back": "Selamat datang kembali.",
+    "start_debugging_practice": "Mulai Latihan Debugging!",
+    "save_your_fixes": "Simpan perbaikan Anda, pantau kemajuan, dan pelajari dengan komunitas.",
+    "already_part_of_club": "Sudah bagian klub?",
+    "new_to_leetbug": "Baru di LeetBug?",
+    "sign_in_to_continue": "Masuk untuk melanjutkan",
+    "sign_in_to_submit": "Masuk untuk mengirim masalah"
+  },
+  "buttons": {
+    "continue_debugging": "Lanjutkan Debugging",
+    "start_a_case": "Mulai Kasus",
+    "cancel": "Batal",
+    "post_discussion": " Publikasi Diskusi",
+    "post": "Posting",
+    "submit": "Kirim",
+    "reset_code": "Reset Kode",
+    "get_hint": "Dapatkan Petunjuk",
+    "next_hint": "Petunjuk Selanjutnya",
+    "save": "Simpan",
+    "delete": "Hapus",
+    "vote": "Vote",
+    "upvote": "Suka",
+    "upvotes": "Suka",
+    "replies": "Balasan",
+    "reply": "Balas",
+    "close": "Tutup",
+    "open": "Buka",
+    "edit": "Edit",
+    "save_changes": "Simpan Perubahan",
+    "cancel_changes": "Batal Perubahan"
+  },
+  "form": {
+    "title": "Judul",
+    "description": "Deskripsi",
+    "summary": "Ringkasan",
+    "category": "Kategori",
+    "difficulty": "Kesulitan",
+    "language": "Bahasa",
+    "buggy_code": "Kode Bermasalah",
+    "fixed_code": "Kode yang Telas",
+    "hint": "Petunjuk",
+    "problem": "Masalah",
+    "body": "Badan",
+    "title_placeholder": "Masukkan Judul",
+    "description_placeholder": "Masukkan Deskripsi",
+    "body_placeholder": "Bagikan konteks, apa yang Anda coba dan di mana Anda terjebak..."
+  },
+  "status": {
+    "queued": "Antrean",
+    "running": "Berjalan",
+    "passed": "Lulus",
+    "failed": "Gagal",
+    "runtime_error": "Error Waktu Eksekusi",
+    "time_limit": "Batas Waktu",
+    "memory_limit": "Batas Memori",
+    "output_limit": "Batas Output",
+    "service_error": "Error Layanan"
+  },
+  "empty_states": {
+    "no_discussions": "Masih tidak ada diskusi. Jadilah yang pertama berbagi pemikiran Anda.",
+    "no_runs": "Run dan pengiriman Anda akan muncul di sini.",
+    "no_problems": "365 Studi Kasus"
+  },
+  "toasts": {
+    "problem_submitted": "Masalah terkirim! Admin akan segera mereview.",
+    "discussion_posted": "Diskusi telah dipublish!"
+  },
+  "modes": {
+    "manual": "Manual",
+    "ai": "Bantu AI"
+  },
+  "filters": {
+    "all": "Semua",
+    "category": "Kategori",
+    "language": "Bahasa",
+    "difficulty": "Kesulitan",
+    "status": "Status",
+    "sort": "Urutan"
+  }
+}

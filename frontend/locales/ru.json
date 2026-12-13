@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "problem_library": "Библиотека задач",
+    "courses": "Курсы",
+    "incidents": "Инциденты",
+    "assessments": "Оценочные задания",
+    "my_progress": "Мой прогресс",
+    "submissions": "Отправленные задачи",
+    "leaderboard": "Таблица лидеров",
+    "discussions": "Обсуждения",
+    "organizations": "Организации",
+    "submit_problem": "Отправить задачу"
+  },
+  "labels": {
+    "work_space": "РАБОЧАЯ ЗОНА",
+    "admin_section": "АДМИНИСТРАЦИЯ",
+    "help_guide": "Помощь и руководство",
+    "privacy_policy": "Политика конфиденциальности",
+    "terms_of_service": "Условия использования",
+    "project_under": "Это проект от nevatal.id для образовательных целей.",
+    "leetbug_version": "LeetBug v1.0"
+  },
+  "auth": {
+    "sign_in": "Войти",
+    "sign_up": "Зарегистрироваться",
+    "create_account": "Создать аккаунт",
+    "welcome_back": "Добро пожаловать обратно.",
+    "start_debugging_practice": "Начните отлаживать практикой.",
+    "save_your_fixes": "Сохраните свои исправления, отслеживайте прогресс и учитесь с комьюнити.",
+    "already_part_of_club": "Уже часть клуба?",
+    "new_to_leetbug": "Новое в LeetBug?",
+    "sign_in_to_continue": "Войти, чтобы продолжить",
+    "sign_in_to_submit": "Войти, чтобы отправить задачу"
+  },
+  "buttons": {
+    "continue_debugging": "Продолжить отладку",
+    "start_a_case": "Начать кейс",
+    "cancel": "Отмена",
+    "post_discussion": "Опубликовать обсуждение",
+    "post": "Отправить",
+    "submit": "Отправить",
+    "reset_code": "Сбросить код",
+    "get_hint": "Получить подсказку",
+    "next_hint": "Следующая подсказка",
+    "save": "Сохранить",
+    "delete": "Удалить",
+    "vote": "Оценить",
+    "upvote": "Оценить",
+    "upvotes": "Оценок",
+    "replies": "Ответа",
+    "reply": "Ответить",
+    "close": "Закрыть",
+    "open": "Открыть",
+    "edit": "Редактировать",
+    "save_changes": "Сохранить изменения",
+    "cancel_changes": "Отмена изменений"
+  },
+  "form": {
+    "title": "Заголовок",
+    "description": "Описание",
+    "summary": "Краткое описание",
+    "category": "Категория",
+    "difficulty": "Сложность",
+    "language": "Язык",
+    "buggy_code": "Болгающий код",
+    "fixed_code": "Исправленный код",
+    "hint": "Подсказка",
+    "problem": "Связанная задача",
+    "body": "Ваше сообщение или вопрос",
+    "title_placeholder": "Введите заголовок",
+    "description_placeholder": "Введите описание",
+    "body_placeholder": "Поделитесь контекстом, что вы пытались и где застряли..."
+  },
+  "status": {
+    "queued": "В очереди",
+    "running": "Выполняется",
+    "passed": "Пройдено",
+    "failed": "Ошибка",
+    "runtime_error": "Ошибка выполнения",
+    "time_limit": "Предел времени",
+    "memory_limit": "Предел памяти",
+    "output_limit": "Предел вывода",
+    "service_error": "Ошибка сервиса"
+  },
+  "empty_states": {
+    "no_discussions": "Здесь еще нет обсуждений. Будьте первыми, поделившись тем, что вы думаете.",
+    "no_runs": "Ваши Runs и отправки появятся здесь.",
+    "no_problems": "365 case studies"
+  },
+  "toasts": {
+    "problem_submitted": "Задача отправлена! Админ скоро ее рассмотрит.",
+    "discussion_posted": "Обсуждение опубликовано!"
+  },
+  "modes": {
+    "manual": "Ручной",
+    "ai": "AI-помощь"
+  },
+  "filters": {
+    "all": "Все",
+    "category": "Категория",
+    "language": "Язык",
+    "difficulty": "Сложность",
+    "status": "Статус",
+    "sort": "Сортировка"
+  }
+}

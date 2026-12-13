@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "problem_library": "Problem library",
+    "courses": "Courses",
+    "incidents": "Incidents",
+    "assessments": "Assessments",
+    "my_progress": "My progress",
+    "submissions": "Submissions",
+    "leaderboard": "Leaderboard",
+    "discussions": "Discussions",
+    "organizations": "Organizations",
+    "submit_problem": "Submit a problem"
+  },
+  "labels": {
+    "work_space": "WORKSPACE",
+    "admin_section": "ADMIN",
+    "help_guide": "Help & guide",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service",
+    "project_under": "This project is under nevatal.id for educational purposes.",
+    "leetbug_version": "LeetBug v1.0"
+  },
+  "auth": {
+    "sign_in": "Sign in",
+    "sign_up": "Sign up",
+    "create_account": "Create account",
+    "welcome_back": "Welcome back.",
+    "start_debugging_practice": "Start debugging practice",
+    "save_your_fixes": "Save your fixes, track progress, and learn with the community.",
+    "already_part_of_club": "Already part of the club?",
+    "new_to_leetbug": "New to LeetBug?",
+    "sign_in_to_continue": "Sign in to continue",
+    "sign_in_to_submit": "Sign in to submit a problem"
+  },
+  "buttons": {
+    "continue_debugging": "Continue debugging",
+    "start_a_case": "Start a case",
+    "cancel": "Cancel",
+    "post_discussion": "Post discussion",
+    "post": "Post",
+    "submit": "Submit",
+    "reset_code": "Reset code",
+    "get_hint": "Get hint",
+    "next_hint": "Next hint",
+    "save": "Save",
+    "delete": "Delete",
+    "vote": "Vote",
+    "upvote": "Upvote",
+    "upvotes": "Upvotes",
+    "replies": "Replies",
+    "reply": "Reply",
+    "close": "Close",
+    "open": "Open",
+    "edit": "Edit",
+    "save_changes": "Save changes",
+    "cancel_changes": "Cancel changes"
+  },
+  "form": {
+    "title": "Title",
+    "description": "Description",
+    "summary": "Summary",
+    "category": "Category",
+    "difficulty": "Difficulty",
+    "language": "Language",
+    "buggy_code": "Buggy code",
+    "fixed_code": "Fixed code",
+    "hint": "Hint",
+    "problem": "Problem",
+    "body": "Body",
+    "title_placeholder": "Enter title",
+    "description_placeholder": "Enter description",
+    "body_placeholder": "Share the context, what you've tried, and where you're stuck..."
+  },
+  "status": {
+    "queued": "Queued",
+    "running": "Running",
+    "passed": "Passed",
+    "failed": "Failed",
+    "runtime_error": "Runtime error",
+    "time_limit": "Time limit",
+    "memory_limit": "Memory limit",
+    "output_limit": "Output limit",
+    "service_error": "Service error"
+  },
+  "empty_states": {
+    "no_discussions": "No discussions here yet. Be the first to share what you're thinking.",
+    "no_runs": "Your runs and submissions will appear here.",
+    "no_problems": "365 case studies"
+  },
+  "toasts": {
+    "problem_submitted": "Problem submitted! An admin will review it soon.",
+    "discussion_posted": "Discussion posted!"
+  },
+  "modes": {
+    "manual": "Manual",
+    "ai": "AI assist"
+  },
+  "filters": {
+    "all": "All",
+    "category": "Category",
+    "language": "Language",
+    "difficulty": "Difficulty",
+    "status": "Status",
+    "sort": "Sort"
+  }
+}

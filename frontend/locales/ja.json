@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "problem_library": "問題ライブラリ",
+    "courses": "コース",
+    "incidents": "インシデント",
+    "assessments": "アセスメント",
+    "my_progress": "私の進捗",
+    "submissions": "提出",
+    "leaderboard": "ランキング",
+    "discussions": "ディスカッション",
+    "organizations": "組織",
+    "submit_problem": "問題の提出"
+  },
+  "labels": {
+    "work_space": "作業領域",
+    "admin_section": "管理者セクション",
+    "help_guide": "ヘルプとガイド",
+    "privacy_policy": "プライバシーポリシー",
+    "terms_of_service": "利用規約",
+    "project_under": "このプロジェクトは Nevatal によって教育目的で作成されました。",
+    "leetbug_version": "LeetBug v1.0"
+  },
+  "auth": {
+    "sign_in": "サインイン",
+    "sign_up": "サインアップ",
+    "create_account": "アカウントを作成",
+    "welcome_back": "ようこそ戻ってこられました。",
+    "start_debugging_practice": "デバッグの練習を始めましょう",
+    "save_your_fixes": "修正を保存し、進捗を追跡し、コミュニティで学びましょう",
+    "already_part_of_club": "すでにクラブのメンバーですか？",
+    "new_to_leetbug": "LeetBugに新しいですか？",
+    "sign_in_to_continue": "サインインして続行",
+    "sign_in_to_submit": "サインインして問題を提出"
+  },
+  "buttons": {
+    "continue_debugging": "デバッグを続行",
+    "start_a_case": "ケースを開始",
+    "cancel": "キャンセル",
+    "post_discussion": "ディスカッションの投稿",
+    "post": "投稿",
+    "submit": "提出",
+    "reset_code": "コードをリセット",
+    "get_hint": "ヒントを入手",
+    "next_hint": "次のヒント",
+    "save": "保存",
+    "delete": "削除",
+    "vote": "投票",
+    "upvote": "いいね",
+    "upvotes": "いいね",
+    "replies": "返信",
+    "reply": "返信",
+    "close": "閉じる",
+    "open": "開く",
+    "edit": "編集",
+    "save_changes": "変更を保存",
+    "cancel_changes": "変更のキャンセル"
+  },
+  "form": {
+    "title": "タイトル",
+    "description": "説明",
+    "summary": "要約",
+    "category": "カテゴリ",
+    "difficulty": "難易度",
+    "language": "言語",
+    "buggy_code": "不良コード",
+    "fixed_code": "修正済みコード",
+    "hint": "ヒント",
+    "problem": "問題",
+    "body": "本文",
+    "title_placeholder": "タイトルを入力",
+    "description_placeholder": "説明を入力",
+    "body_placeholder": "コンテキスト、何を試したか、どこでつまずいたかを共有..."
+  },
+  "status": {
+    "queued": "キュー待ち",
+    "running": "実行中",
+    "passed": "合格",
+    "failed": "失敗",
+    "runtime_error": "実行時エラー",
+    "time_limit": "タイムアウト",
+    "memory_limit": "メモリ制限",
+    "output_limit": "出力制限",
+    "service_error": "サービスエラー"
+  },
+  "empty_states": {
+    "no_discussions": "まだディスカッションはありません。最初にあなたの考えを共有してみませんか。",
+    "no_runs": "あなたのランと提出はここに表示されます。",
+    "no_problems": "365ケーススタディ"
+  },
+  "toasts": {
+    "problem_submitted": "問題が送信されました！管理者が soon でレビューします。",
+    "discussion_posted": "ディスカッションが投稿されました！"
+  },
+  "modes": {
+    "manual": "手動",
+    "ai": "AIサポート"
+  },
+  "filters": {
+    "all": "すべて",
+    "category": "カテゴリ",
+    "language": "言語",
+    "difficulty": "難易度",
+    "status": "ステータス",
+    "sort": "ソート"
+  }
+}

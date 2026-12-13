@@ -1,0 +1,106 @@
+{
+  "navigation": {
+    "problem_library": "问题库",
+    "courses": "课程",
+    "incidents": "事件",
+    "assessments": "评估",
+    "my_progress": "我的进度",
+    "submissions": "提交",
+    "leaderboard": "排行榜",
+    "discussions": "讨论",
+    "organizations": "组织",
+    "submit_problem": "提交问题"
+  },
+  "labels": {
+    "work_space": "工作区",
+    "admin_section": "管理区",
+    "help_guide": "帮助和指南",
+    "privacy_policy": "隐私政策",
+    "terms_of_service": "服务条款",
+    "project_under": "本项目由 nevatal 制作，仅供教育用途。",
+    "leetbug_version": "LeetBug v1.0"
+  },
+  "auth": {
+    "sign_in": "登录",
+    "sign_up": "注册",
+    "create_account": "创建账户",
+    "welcome_back": "欢迎回来",
+    "start_debugging_practice": "开始调试练习",
+    "save_your_fixes": "保存您的修复，跟踪进度，并与社区一起学习",
+    "already_part_of_club": "已经是俱乐部成员了吗？",
+    "new_to_leetbug": "LeetBug 新手吗？",
+    "sign_in_to_continue": "登录以继续",
+    "sign_in_to_submit": "登录以提交问题"
+  },
+  "buttons": {
+    "continue_debugging": "继续调试",
+    "start_a_case": "开始案例",
+    "cancel": "取消",
+    "post_discussion": "发布讨论",
+    "post": "发布",
+    "submit": "提交",
+    "reset_code": "重置代码",
+    "get_hint": "获取提示",
+    "next_hint": "下一条提示",
+    "save": "保存",
+    "delete": "删除",
+    "vote": "投票",
+    "upvote": "点赞",
+    "upvotes": "点赞",
+    "replies": "回复",
+    "reply": "回复",
+    "close": "关闭",
+    "open": "打开",
+    "edit": "编辑",
+    "save_changes": "保存更改",
+    "cancel_changes": "取消更改"
+  },
+  "form": {
+    "title": "标题",
+    "description": "描述",
+    "summary": "摘要",
+    "category": "类别",
+    "difficulty": "难度",
+    "language": "语言",
+    "buggy_code": "有bug的代码",
+    "fixed_code": "修复后的代码",
+    "hint": "提示",
+    "problem": "问题",
+    "body": "正文",
+    "title_placeholder": "输入标题",
+    "description_placeholder": "输入描述",
+    "body_placeholder": "分享上下文、您尝试过的情况以及您卡在哪里..."
+  },
+  "status": {
+    "queued": "排队中",
+    "running": "运行中",
+    "passed": "通过",
+    "failed": "失败",
+    "runtime_error": "运行时错误",
+    "time_limit": "超时",
+    "memory_limit": "内存限制",
+    "output_limit": "输出限制",
+    "service_error": "服务错误"
+  },
+  "empty_states": {
+    "no_discussions": "这里还没有讨论。成为第一个分享想法的人吧。",
+    "no_runs": "您的运行和提交将会出现在这里。",
+    "no_problems": "365 个案例研究"
+  },
+  "toasts": {
+    "problem_submitted": "问题已提交！管理员将 soon 进行审查。",
+    "discussion_posted": "讨论已发布！"
+  },
+  "modes": {
+    "manual": "手动",
+    "ai": "AI辅助"
+  },
+  "filters": {
+    "all": "全部",
+    "category": "类别",
+    "language": "语言",
+    "difficulty": "难度",
+    "status": "状态",
+    "sort": "排序"
+  }
+}
